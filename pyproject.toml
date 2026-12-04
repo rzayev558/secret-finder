@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secret-finder"
+version = "0.1.0"
+description = "Find passwords, keys and tokens introduced by a git change."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+secret-finder = "secret_finder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

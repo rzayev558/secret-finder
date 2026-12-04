@@ -3,6 +3,8 @@
 A small, dependency-free CLI that finds passwords, API keys and tokens
 **introduced by a git change**, before they reach a remote.
 
+Used claude-code for creating the project.
+
 ```
 $ secret-finder --commit HEAD
 config/settings.py:12  HIGH    AWS access key ID                                [aws-access-key-id]  AKIA********PD
